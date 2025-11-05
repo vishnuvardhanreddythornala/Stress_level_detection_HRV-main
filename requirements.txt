@@ -1,0 +1,17 @@
+pandas
+numpy
+tensorflow_cpu==2.18.0
+tensorflow-io-gcs-filesystem==0.37.1
+keras==3.8.0
+scikit-learn
+joblib
+seaborn
+streamlit
+matplotlib
+scipy
+category_encoders
+ydata-profiling
+visions
+imbalanced-learn
+streamlit-aggrid
+nbformat

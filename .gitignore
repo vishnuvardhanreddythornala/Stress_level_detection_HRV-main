@@ -1,0 +1,44 @@
+# ===== Python compiled files =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# ===== Model and preprocessing artifacts =====
+*.pkl
+*.h5
+*.joblib
+*.pickle
+
+# ===== Data folders =====
+data/
+*.csv
+*.xlsx
+
+# ===== Environment / virtual envs =====
+.venv/
+venv/
+env/
+ENV/
+*.env
+
+# ===== IDE / Editor settings =====
+.vscode/
+.idea/
+*.code-workspace
+
+# ===== Jupyter cache =====
+.ipynb_checkpoints/
+
+# ===== Logs, reports, temporary files =====
+*.log
+*.tmp
+*.bak
+*.swp
+ydata_profiling_report.html
+
+# ===== OS-generated files =====
+.DS_Store
+Thumbs.db
